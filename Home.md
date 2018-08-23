@@ -8,6 +8,7 @@ Bugs
 
 Features
 - provide summary info around outlier flow days?
+- selecting manually defaults to all years
 
 Other
 - Language around selecting year by flow might be clarified  
