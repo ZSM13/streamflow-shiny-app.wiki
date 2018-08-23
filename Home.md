@@ -9,7 +9,9 @@ Bugs
 Possible features
 - provide summary info around outlier flow days?
 - plot mean?
-- selecting manually defaults to all years
+- selecting manually defaults to all years\
+- looking for correlations between rivers-- similar watersheds?
+- looking for rivers with long-term trends?
 
 Other
 - Language around selecting year by flow might be clarified  
